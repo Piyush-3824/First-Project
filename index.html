@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <style>
+        html{
+            background-image: url("Bafckground.jpg");
+            background-size: cover;
+        }
+        body{
+            text-align: center;
+        }
+        a img{
+            height:25vh;
+            width: 30vw;
+            margin: 5px;
+            transition: transform 0.2s ease;
+        }
+        a img:hover{
+            transform: scale(1.1);
+        }
+        .lightbox{
+            background-color: rgba(0,0,0,0.8);
+            position: absolute;
+            height: 100vh;
+            width: 100vw;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            pointer-events: none;
+            transition:opacity 0.8s ease;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .lightbox img{
+            height: 60vh;
+            width: 80vw;
+        }
+        .lightbox:target{
+            opacity: 1;
+            pointer-events:auto;
+        }
+        .close{
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+        }
+        #hii{
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+    <div id="hii">
+
+        <a href="#img1"><img src="Clover.jpg" alt="clover"></a>
+        <a href="#img2"><img src="luffy.jpg" alt="luffy"></a>
+        <a href="#img3"><img src="Zoro.jpg" alt="Zoro"></a>
+        <a href="#img4"><img src="Sanji.jpg" alt="Sanji"></a>
+        <a href="#img5"><img src="Luffy2.jpg" alt="Luffy2"></a>
+        <a href="#img6"><img src="random.jpg" alt="random"></a>
+        <a href="#img7"><img src="random2.jpg" alt="random2"></a>
+        <a href="#img8"><img src="Eclipse.jpg" alt="Eclipse"></a>
+        <a href="#img9"><img src="Naruto Uzumaki.jpg" alt="Naruto"></a>
+        <a href="#img10"><img src="Gojo.jpg" alt="Gojo"></a>
+        <a href="#img11"><img src="Ayokiji.jpg" alt="Ayokiji"></a>
+        <a href="#img12"><img src="Car.avif" alt="Car"></a>
+    </div>
+<div class="lightbox" id="img1">
+    <a href="#" class="close" ></a>
+    <img src="Clover.jpg" alt="">
+</div>
+<div class="lightbox" id="img2">
+    <a href="#" class="close" ></a>
+    <img src="luffy.jpg" alt="">
+</div>
+<div class="lightbox" id="img3">
+    <a href="#" class="close" ></a>
+    <img src="Zoro.jpg" alt="">
+</div>
+<div class="lightbox" id="img4">
+    <a href="#" class="close" ></a>
+    <img src="Sanji.jpg" alt="">
+</div>
+<div class="lightbox" id="img5">
+    <a href="#" class="close" ></a>
+    <img src="Luffy2.jpg" alt="">
+</div>
+<div class="lightbox" id="img6">
+    <a href="#" class="close" ></a>
+    <img src="random.jpg" alt="">
+</div>
+<div class="lightbox" id="img7">
+    <a href="#" class="close" ></a>
+    <img src="random2.jpg" alt="">
+</div>
+<div class="lightbox" id="img8">
+    <a href="#" class="close" ></a>
+    <img src="Eclipse.jpg" alt="">
+</div>
+<div class="lightbox" id="img9">
+    <a href="#" class="close" ></a>
+    <img src="Naruto Uzumaki.jpg" alt="">
+</div>
+<div class="lightbox" id="img10">
+    <a href="#" class="close" ></a>
+    <img src="Gojo.jpg" alt="">
+</div>
+<div class="lightbox" id="img11">
+    <a href="#" class="close" ></a>
+    <img src="Ayokiji.jpg" alt="">
+</div>
+<div class="lightbox" id="img12">
+    <a href="#" class="close" ></a>
+    <img src="Car.avif" alt="">
+</div>
+</body>
+</html>
